@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://Mirik9724.github.io/bsi
+
+# Sitemaps
+Sitemap: https://Mirik9724.github.io/bsi/sitemap.xml

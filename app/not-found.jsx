@@ -9,9 +9,10 @@ export default function NotFound() {
         <>
             <Header />
             <div className="center-hor">
-                <h1>404 - Упс</h1>
+
                 <div className="mlg-v1">
-                    <p>Такой страницы не существует.</p>
+                    <h1>404 - Мы не нашли страницу</h1>
+                    <p>Упс... такой страницы не существует.</p>
                     <Link href="/">На главную</Link>
                 </div>
             </div>

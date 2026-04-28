@@ -26,7 +26,9 @@ function Header() {
                 <ul className="header-ul">
                     <nav>
                         <Link href="/">Главная</Link>
-                        <a href="https://youtu.be/dQw4w9WgXcQ?si=KY2WzjMHBzbqXEaH" target="_blank">Получить Пин Пина</a>
+                        <Link href="/sponsors">Спонсоры</Link>
+                        <Link href="/plans">Наши планы</Link>
+                        <a href="https://youtu.be/dQw4w9WgXcQ" target="_blank">Получить Пин Пина</a>
                     </nav>
                 </ul></div>
         </header>

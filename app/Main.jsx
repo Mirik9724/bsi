@@ -22,6 +22,11 @@ function Main() {
 
                         <img src="img/game/spike.png" width="300" height="300" style={{ borderRadius: '20px' }} />
 
+                        <p>А так же мы провели совещание с коллегами и создали эксклюзивный пин пина в честь этого ивента.</p>
+                        <img src="img/game/pin.png" width="300" style={{ borderRadius: '20px' }} />
+
+                        <br/><button className="mlg-v1-button" onClick={() => window.open('https://youtu.be/dQw4w9WgXcQ', '_blank')}>Получить пин</button>
+
                     </div>
 
 
@@ -36,7 +41,7 @@ function Main() {
                             willChange: "transform, box-shadow, border-radius"
                         }}>
                             <iframe
-                                src="https://youtu.be/7B0-WJ5QYsc?si=Upm9UliM-h0ChxB8"
+                                src="https://www.youtube.com//embed/7B0-WJ5QYsc"
                                 title="YouTube Playlist"
                                 frameBorder="0"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
